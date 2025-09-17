@@ -1,0 +1,4 @@
+dir,case_id,slide_id,label,sex,age,site
+/jhcnas5/jmabq/Pathology/NanfangHospital/cohort1,PA1607767,1012871,CRC,male,79,Metastatic
+/jhcnas5/jmabq/Pathology/NanfangHospital/cohort1,PA1603883,1012872,others,female,61,Metastatic
+/jhcnas5/jmabq/Pathology/NanfangHospital/cohort1,PA1603510,1012853;1012854;1012855;1012856,breast,female,51,Metastatic
